@@ -1,0 +1,35 @@
+{
+  "name": "hsbc-converter",
+  "version": "1.0.0",
+  "description": "汇丰银行Pdf文件转换",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/my1503-eng/hsbc-converter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/my1503-eng/hsbc-converter/issues"
+  },
+  "homepage": "https://github.com/my1503-eng/hsbc-converter#readme",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1187.0",
+    "inngest": "^4.27.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}
